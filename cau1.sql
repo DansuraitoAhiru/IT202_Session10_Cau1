@@ -27,6 +27,14 @@ as
 	select Patient_ID, Full_Name, Age, Room_Number
 	from patients
 	where Age>0
-with check option;
+	with check option;
 
 select * from Reception_Patient_View;
+
+UPDATE Reception_Patient_View
+SET Age = 15
+WHERE Patient_ID = 1;
+
+UPDATE Reception_Patient_View
+SET Age = -5
+WHERE Patient_ID = 1;
